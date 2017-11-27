@@ -1,4 +1,3 @@
-Welcome to the fbcmd4j wiki!
 
 # Acerca de
 fbcmd4j es la creación de un cliente en Facebook en línea de comando.
@@ -23,7 +22,7 @@ https://github.com/al02783832/fbcmd4j/
 2.	Seleccionar la carpeta raíz donde se clonó el proyecto.
 
 
-*Configuración de las propiedades
+### Configuración de las propiedades
 
 Dentro del archivo fbcmd4j.properties se puede modificar la configuración de la conexión al API de Facebook
 
